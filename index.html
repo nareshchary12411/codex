@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Carter | Portfolio</title>
+  <meta name="description" content="Personal portfolio website for Alex Carter, frontend engineer and UI/UX designer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+  <header class="site-header glass reveal">
+    <a class="logo" href="#hero" aria-label="Go to top">Alex<span>Carter</span></a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light mode">
+      <span class="toggle-knob"></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="hero-layout reveal">
+        <div class="hero-text">
+          <p class="eyebrow">Frontend Engineer • UI/UX Designer</p>
+          <h1>Designing memorable digital products that users love.</h1>
+          <p class="tagline">I create elegant, accessible, and high-performance interfaces with a strong product mindset and visual precision.</p>
+          <div class="cta-group">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact</a>
+          </div>
+          <div class="social-links" aria-label="Social media">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.4-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1 2.1.8 2.6.5.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.4-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.7.9 1.1 2 1.1 3.2 0 4.5-2.8 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5.01 2.5 2.5 0 0 0 0-5ZM3 9.5h4v12H3v-12Zm7 0h3.8v1.7h.1c.5-.9 1.9-1.9 3.9-1.9 4.2 0 5 2.7 5 6.3v5.9h-4v-5.2c0-1.2 0-2.8-1.8-2.8s-2.1 1.3-2.1 2.7v5.3h-4v-12Z"/></svg>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.7L23 22h-6.1l-4.8-6.3L6.6 22H3.5l7.3-8.2L1 2h6.2l4.4 5.8L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual glass">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="Portrait of Alex Carter" class="profile-photo" />
+          <h2>Alex Carter</h2>
+          <p>Crafting thoughtful interfaces with clean code and sharp details.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-heading reveal">
+        <h2>About Me</h2>
+        <p>I bridge visual design and frontend engineering to build impactful digital experiences.</p>
+      </div>
+      <div class="about-grid reveal">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Working on design and development" class="about-photo" />
+        <div class="about-content">
+          <p>I am a product-focused developer with 6+ years of experience designing and building web applications for startups and enterprise teams. My approach combines scalable frontend architecture, intuitive UX, and refined visual execution.</p>
+          <div class="info-cards">
+            <article class="glass card"><h3>Experience</h3><p>6+ Years</p></article>
+            <article class="glass card"><h3>Location</h3><p>Berlin, Germany</p></article>
+            <article class="glass card"><h3>Projects</h3><p>48 Completed</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="section-heading reveal">
+        <h2>Skills</h2>
+        <p>Technologies I use to design and develop reliable, modern web products.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass reveal" data-progress="96"><h3>HTML</h3><div class="progress-track"><div class="progress-bar"></div></div></article>
+        <article class="skill-card glass reveal" data-progress="93"><h3>CSS</h3><div class="progress-track"><div class="progress-bar"></div></div></article>
+        <article class="skill-card glass reveal" data-progress="89"><h3>JavaScript</h3><div class="progress-track"><div class="progress-bar"></div></div></article>
+        <article class="skill-card glass reveal" data-progress="86"><h3>React</h3><div class="progress-track"><div class="progress-bar"></div></div></article>
+        <article class="skill-card glass reveal" data-progress="82"><h3>Node.js</h3><div class="progress-track"><div class="progress-bar"></div></div></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-heading reveal">
+        <h2>Featured Projects</h2>
+        <p>Selected work balancing business impact, user experience, and technical quality.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card glass reveal">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="Analytics dashboard project" />
+          <div class="project-content"><h3>Pulse Analytics</h3><p>Data-rich SaaS dashboard with live KPI tracking and granular filters.</p><p class="tech-stack">React • Node.js • Chart.js</p><div class="project-actions"><a href="#" class="btn btn-primary">Live Demo</a><a href="#" class="btn btn-secondary">GitHub</a></div></div>
+        </article>
+        <article class="project-card glass reveal">
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1000&q=80" alt="E-commerce project" />
+          <div class="project-content"><h3>Luxe Commerce</h3><p>Premium ecommerce experience focused on conversions and quick checkout.</p><p class="tech-stack">Next.js • Stripe • Tailwind</p><div class="project-actions"><a href="#" class="btn btn-primary">Live Demo</a><a href="#" class="btn btn-secondary">GitHub</a></div></div>
+        </article>
+        <article class="project-card glass reveal">
+          <img src="https://images.unsplash.com/photo-1482062364825-616fd23b8fc1?auto=format&fit=crop&w=1000&q=80" alt="Collaboration project" />
+          <div class="project-content"><h3>Flow Workspace</h3><p>Collaborative workspace with tasks, messaging, and team productivity insights.</p><p class="tech-stack">Vue • Firebase • D3.js</p><div class="project-actions"><a href="#" class="btn btn-primary">Live Demo</a><a href="#" class="btn btn-secondary">GitHub</a></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience">
+      <div class="section-heading reveal">
+        <h2>Experience Timeline</h2>
+        <p>Professional milestones and impactful product contributions.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><span class="year">2024 — Present</span><h3>Senior Frontend Engineer</h3><h4>Nova Digital Studio</h4><p>Leading frontend strategy, UI quality standards, and accessibility for large-scale products.</p></article>
+        <article class="timeline-item reveal"><span class="year">2021 — 2024</span><h3>UI Engineer</h3><h4>Brightline Tech</h4><p>Built and scaled a design system while shipping dashboards used by thousands of daily users.</p></article>
+        <article class="timeline-item reveal"><span class="year">2018 — 2021</span><h3>Frontend Developer</h3><h4>Pixel Foundry</h4><p>Delivered responsive marketing and web app experiences with strong performance outcomes.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-heading reveal">
+        <h2>Contact</h2>
+        <p>If you have a project in mind, I’d love to hear about it.</p>
+      </div>
+      <form class="contact-form glass reveal" aria-label="Contact form">
+        <label>Name<input type="text" name="name" required placeholder="Your name" /></label>
+        <label>Email<input type="email" name="email" required placeholder="you@example.com" /></label>
+        <label>Message<textarea name="message" rows="5" required placeholder="Tell me about your project"></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Alex Carter. All rights reserved.</p>
+    <div class="social-links">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+    </div>
+    <a class="back-to-top" href="#hero">Back to Top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
